@@ -1,0 +1,5 @@
+{
+  "name": "MailZen AI",
+  "description": "An intelligent email aggregator for Outlook and Gmail that uses Gemini to categorize, summarize, and prioritize critical communications to ensure no important tasks are missed.",
+  "requestFramePermissions": []
+}
